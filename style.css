@@ -36,7 +36,7 @@ header {
     }
   }
 
-  & .button {
+  & button {
     width: 186px;
     height: 42px;
     border-radius: 21px;
@@ -45,7 +45,113 @@ header {
     align-items: center;
     justify-content: center;
     color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
     font-weight: 600;
+    border: none;
+    cursor: pointer;
   }
 }
 /* FIM - HEADER */
+
+
+/* INICIO SECTION - HERO */
+.hero {
+  width: 100%;
+  height: 100vh;
+  background: #0e0e0e;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 48px 71px;
+
+  & .div-esquerda {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+
+    & .caixa-laranja {
+      width: 264px;
+      height: 42px;
+      border-radius: 10px;
+      background: #f5631f;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      & h3 {
+        font-size: 16px;
+        font-weight: 600;
+      }
+    }
+
+    & h2 {
+      width: 695px;
+      color: #fff;
+      font-size: 64px;
+      font-weight: 700;
+      line-height: 108.073%;
+    }
+
+    & p {
+      width: 695px;
+      color: #c7c7c2;
+      font-size: 19px;
+      font-weight: 400;
+    }
+
+    & button {
+      width: 211px;
+      height: 42px;
+      border-radius: 15px;
+      background: #f5631f;
+      border: none;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    & .diferenciais {
+      color: #999994;
+      font-family: Inter;
+      font-size: 16px;
+      font-weight: 500;
+    }
+  }
+
+  & .div-direita {
+    display: flex;
+    flex-direction: column;
+    padding: 34px 22px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 38px;
+    background: #212121;
+
+    & h3 {
+      color: #b2b2ad;
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    & img {
+      width: 530px;
+    }
+
+    & button {
+      width: 197px;
+      padding: 13px 20px;
+      border-radius: 20px;
+      background: #fff;
+      border: none;
+      color: #0e0e0e;
+      font-family: Inter;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+  }
+}
+/* FIM SECTION - HERO */
