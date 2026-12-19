@@ -21,7 +21,6 @@ header {
 
   & .logo {
     color: #f5631f;
-    font-family: Inter;
     font-size: 36px;
     font-weight: 700;
   }
@@ -53,7 +52,6 @@ header {
   }
 }
 /* FIM - HEADER */
-
 
 /* INICIO SECTION - HERO */
 .hero {
@@ -155,3 +153,123 @@ header {
   }
 }
 /* FIM SECTION - HERO */
+
+/* INICIO - SECTION QUALITY */
+.section-quality {
+  width: 100%;
+  height: 105px;
+  background: #f5631f;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 180px;
+
+  & p {
+    color: #0e0e0e;
+    font-size: 22px;
+    font-weight: 700;
+  }
+}
+/* FIM - SECTION - QUALITY */
+
+/* INICIO - SECTION ABOUT */
+.about {
+  width: 100%;
+  padding: 117px 71px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f7f6f2;
+
+  & .about-left {
+    display: flex;
+    flex-direction: column;
+
+    & h3 {
+      color: #f5631f;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    & h2 {
+      width: 539px;
+      color: #0e0e0e;
+      font-size: 50px;
+      font-weight: 700;
+      line-height: 70px;
+    }
+
+    & p {
+      width: 551px;
+      color: #615e59;
+      font-size: 20px;
+      font-weight: 400;
+    }
+  }
+
+  & .about-right {
+    display: flex;
+    gap: 30px;
+
+    & .card {
+      width: 190px;
+      height: 350px;
+      border-radius: 24px;
+      background: #fff;
+      padding: 30px 21px;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: flex-start;
+
+      & h3 {
+        color: #f5631f;
+        font-family: Inter;
+        font-size: 18px;
+        font-weight: 700;
+      }
+
+      & .text-card {
+        margin-bottom: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+
+        & h2 {
+          color: #0e0e0e;
+          font-family: Inter;
+          font-size: 20px;
+          font-weight: 700;
+          height: 47px;
+        }
+
+        & .text-card p {
+          color: #615e59;
+          font-family: Inter;
+          font-size: 15px;
+          font-weight: 400;
+        }
+      }
+
+      & button {
+        width: 46px;
+        height: 46px;
+        border-radius: 23px;
+        background: #ede5d9;
+        border: none;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+
+        & img{
+          width: 20px;
+        }
+      }
+    }
+  }
+}
+/* FIM - SECTION ABOUT */
