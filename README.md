@@ -12,7 +12,7 @@
   <a href="https://github.com/euFehVieira/FehCapas">
     <img src="https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositório no GitHub" />
   </a>
-  <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-FF6B35?style=for-the-badge" alt="Em desenvolvimento" />
+  <img src="https://img.shields.io/badge/STATUS-PROJETO%20CONCLUÍDO-2EA44F?style=for-the-badge" alt="Projeto concluído" />
 
   <br><br>
 
@@ -168,6 +168,8 @@ O Git foi utilizado para organizar o trabalho com branches específicas, commits
 Esse fluxo ajudou a praticar o versionamento de código e a manter um histórico organizado da evolução do projeto.
 
 ## Melhorias e próximos passos
+
+O desenvolvimento da landing page foi concluído. As funcionalidades abaixo representam possíveis evoluções futuras, caso o projeto avance para uma experiência de compra e personalização completa.
 
 - [x] Estrutura inicial da landing page
 - [x] Header e navegação
