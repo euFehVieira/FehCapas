@@ -87,6 +87,15 @@ As bibliotecas GSAP são carregadas por CDN no próprio HTML. Não há processo 
 - **Visual Studio Code:** ambiente de desenvolvimento.
 - **Git e GitHub:** controle de versão, branches, commits e integração das etapas por Pull Requests.
 
+### Inteligência artificial como apoio
+
+Durante o desenvolvimento, também foram utilizadas ferramentas de inteligência artificial como apoio ao processo:
+
+- **ChatGPT:** orientação durante o desenvolvimento, esclarecimento de dúvidas, apoio na compreensão de conceitos e organização das etapas do projeto.
+- **Claude:** apoio na implementação e nos ajustes de responsividade, além da criação e refinamento das animações utilizando GSAP.
+
+As ferramentas foram utilizadas como suporte ao desenvolvimento e ao aprendizado, auxiliando na resolução de problemas e na evolução da interface.
+
 ## Responsividade e experiência
 
 A interface possui regras específicas para diferentes larguras de tela, com ajustes em tipografia, espaçamentos, imagens, navegação, cards e organização das seções.
