@@ -1,76 +1,111 @@
 <div align="center">
 
-# 🧡 FEHCAPAS
+  <h1>FEHCAPAS</h1>
 
-### Sua capa conta a sua história.
+  <p>
+    <strong>Sua capa conta a sua história.</strong>
+  </p>
 
-Uma landing page para uma loja de capinhas de celular, com foco em personalização, identidade visual e experiência de compra.
+  <p>
+    Uma landing page para uma marca de capinhas de celular, com foco em personalização, estilo e experiência de compra.
+  </p>
 
-<br />
+  <a href="https://github.com/euFehVieira/FehCapas">
+    <img src="https://img.shields.io/badge/REPOSITÓRIO-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-orange?style=for-the-badge)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  <br><br>
+
+  <img src="https://img.shields.io/badge/STATUS-EM%20DESENVOLVIMENTO-FF6B35?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
 </div>
 
 ---
 
-## 📌 Sobre o projeto
+## Sobre o projeto
 
-O **FEHCAPAS** é um projeto de desenvolvimento front-end que apresenta uma proposta de loja de capinhas para celular. A ideia é oferecer uma experiência visual que destaque a personalização dos produtos e ajude o visitante a conhecer as opções disponíveis.
+O **FEHCAPAS** é um projeto de desenvolvimento front-end que apresenta a proposta de uma loja de capinhas para celular. A experiência foi pensada para destacar a personalização dos produtos e mostrar ao visitante diferentes possibilidades de estilo.
 
-A página está sendo construída a partir de um protótipo desenvolvido no Figma, transformando o layout planejado em uma interface utilizando HTML e CSS.
+A interface está sendo desenvolvida com base em um protótipo criado no Figma, transformando o planejamento visual em uma página web utilizando HTML e CSS.
 
-## ✨ Seções da página
+A ideia central da marca é simples: cada pessoa tem seu próprio estilo, e a capinha também pode representar isso.
 
-O projeto está sendo desenvolvido por etapas. Até o momento, a estrutura conta com:
+## Objetivos
 
-- **Header:** navegação principal e acesso à personalização.
-- **Hero:** apresentação da marca e chamada para ação.
-- **Diferenciais:** destaque para benefícios como visualização prévia, proteção e envio nacional.
-- **Sobre a FEHCAPAS:** apresentação da experiência de escolha, personalização e visualização.
-- **Personalizar capinha:** seção de apresentação das possibilidades de customização.
-- **Coleções:** exposição de estilos de capinhas e seus valores.
-- **Footer:** rodapé com informações complementares da página — em desenvolvimento.
+- Desenvolver uma landing page com identidade visual própria.
+- Apresentar os produtos e as possibilidades de personalização.
+- Organizar as informações de forma clara e intuitiva.
+- Praticar a construção de interfaces a partir de um protótipo no Figma.
+- Evoluir habilidades de desenvolvimento front-end e organização de código.
+- Aplicar Git e GitHub no controle de versão do projeto.
 
-## 🛠️ Tecnologias utilizadas
+## Seções da página
 
-| Tecnologia | Utilização |
+| Seção | Descrição |
 |---|---|
-| HTML5 | Estruturação e organização do conteúdo |
-| CSS3 | Estilização, layout e identidade visual |
-| Google Fonts | Tipografia com Poppins e Inter |
-| Figma | Prototipação e referência visual |
+| **Header** | Identidade da marca e navegação principal. |
+| **Hero** | Apresentação da FEHCAPAS e chamada para personalização. |
+| **Diferenciais** | Destaque para benefícios e características da experiência. |
+| **Sobre** | Apresentação da proposta e das etapas de personalização. |
+| **Personalizar capinha** | Área visual que apresenta opções para montar uma capa. |
+| **Coleções** | Exposição de estilos de capinhas e valores. |
+| **Footer** | Rodapé com identidade da marca e links para redes profissionais. |
 
-## 🎨 Identidade visual
+## Tecnologias e ferramentas
 
-A interface utiliza uma combinação de tons escuros, claros e laranja para reforçar a identidade da marca.
+<div align="center">
 
-- **Laranja:** destaque e personalidade.
-- **Preto:** contraste e sofisticação.
-- **Tons claros:** equilíbrio e legibilidade.
-- **Poppins e Inter:** tipografia da interface.
+  <img src="https://skillicons.dev/icons?i=html,css" />
 
-## 💻 Como executar o projeto
+  <br><br>
 
-Não é necessário instalar dependências para visualizar a versão atual.
+  <img src="https://skillicons.dev/icons?i=figma,vscode,git,github" />
 
-1. Clone o repositório:
+</div>
 
-   ```bash
-   git clone https://github.com/euFehVieira/FehCapas.git
-   ```
+### Desenvolvimento
 
-2. Entre na pasta:
+- **HTML5:** estruturação semântica e organização do conteúdo.
+- **CSS3:** estilização, layouts, cores, tipografia e composição visual.
+- **Google Fonts:** utilização das famílias Poppins e Inter.
 
-   ```bash
-   cd FehCapas
-   ```
+### Design e planejamento
 
-3. Abra o arquivo `index.html` no navegador ou utilize a extensão **Live Server** no VS Code.
+- **Figma:** criação do protótipo e referência para o desenvolvimento da interface.
+- **Visual Design:** aplicação de hierarquia visual, contraste e consistência entre as seções.
 
-## 📂 Estrutura atual
+## Identidade visual
+
+A identidade da FEHCAPAS combina tons escuros, superfícies claras e laranja para criar contraste e destacar os principais elementos da interface.
+
+- **Laranja — #F5631F:** cor de destaque e personalidade da marca.
+- **Preto — #0E0E0E:** contraste e destaque visual.
+- **Tons claros — #F7F6F2:** equilíbrio e organização do conteúdo.
+- **Poppins e Inter:** tipografias utilizadas na interface.
+
+## Como executar o projeto
+
+O projeto utiliza HTML e CSS, portanto não é necessário instalar dependências para visualizar a página.
+
+**1. Clone o repositório**
+
+```bash
+git clone https://github.com/euFehVieira/FehCapas.git
+```
+
+**2. Acesse a pasta**
+
+```bash
+cd FehCapas
+```
+
+**3. Abra o projeto**
+
+Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão **Live Server** no Visual Studio Code.
+
+## Estrutura do projeto
 
 ```
 FehCapas/
@@ -80,30 +115,51 @@ FehCapas/
 └── README.md
 ```
 
-## 🚧 Próximos passos
+## Processo de desenvolvimento
+
+O projeto está sendo construído por etapas, com o objetivo de manter o desenvolvimento organizado e facilitar a evolução de cada parte da interface.
+
+O versionamento é realizado com **Git e GitHub**, utilizando branches para desenvolver seções separadamente, commits para registrar as alterações e Pull Requests para revisar e integrar cada etapa à branch principal.
+
+## Próximas melhorias
 
 - [x] Estrutura inicial da página
 - [x] Header e navegação visual
-- [x] Seção principal (Hero)
+- [x] Seção Hero
+- [x] Seção de diferenciais
 - [x] Seção Sobre
-- [x] Apresentação da personalização
+- [x] Seção de personalização
 - [x] Seção de coleções
-- [ ] Finalização do Footer
+- [x] Footer
 - [ ] Revisão geral da interface
-- [ ] Ajustes de responsividade e acessibilidade
+- [ ] Ajustes de responsividade
+- [ ] Melhorias de acessibilidade
+- [ ] Refinamento dos detalhes visuais
 
-## 📚 Objetivo de aprendizagem
+---
 
-Além de desenvolver uma interface para uma loja fictícia, este projeto também faz parte da minha prática de desenvolvimento front-end e versionamento de código.
+## Desenvolvedor
 
-Durante o desenvolvimento, estou utilizando o **Git e o GitHub** para organizar o trabalho em branches por seção, registrar alterações com commits e integrar cada etapa à branch principal por meio de Pull Requests.
+<div align="center">
+
+  **Fernando Vieira**
+
+  Desenvolvedor Front-end | UI/UX Designer
+
+  <a href="https://github.com/euFehVieira">
+    <img src="https://img.shields.io/badge/GitHub-euFehVieira-181717?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/perfilfernandovieira/">
+    <img src="https://img.shields.io/badge/LinkedIn-Fernando%20Vieira-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+
+</div>
 
 ---
 
 <div align="center">
 
-**FEHCAPAS — Personalize do seu jeito. 🧡**
-
-Desenvolvido por [Fernando Vieira](https://github.com/euFehVieira)
+  <sub>FEHCAPAS — Personalize do seu jeito. 🧡</sub>
 
 </div>
