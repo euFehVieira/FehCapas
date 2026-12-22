@@ -9,23 +9,35 @@
   <body>
     <!-- INICIO - HEADER -->
     <header>
-      <a href="#" class="logo"><span>FEH</span>CAPAS</a>
+      <a href="#inicio" class="logo" aria-label="FEHCAPAS - início"><span>FEH</span>CAPAS</a>
 
-      <div class="navbar">
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="menu-principal"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar" id="menu-principal" aria-label="Navegação principal">
         <ul>
-          <li><a href="#">Capas</a></li>
-          <li><a href="#">Personalise</a></li>
-          <li><a href="#">Coleções</a></li>
-          <li><a href="#">Sobre</a></li>
+          <li><a href="#colecoes">Capas</a></li>
+          <li><a href="#personalizar">Personalize</a></li>
+          <li><a href="#colecoes">Coleções</a></li>
+          <li><a href="#sobre">Sobre</a></li>
         </ul>
-      </div>
+      </nav>
 
-      <button>Criar minha capa</button>
+      <a class="header-cta" href="#personalizar">Criar minha capa</a>
     </header>
     <!-- FIM - HEADER -->
 
     <!-- INICIO SECTION HERO -->
-    <section class="hero">
+    <section class="hero" id="inicio">
       <div class="div-esquerda">
         <div class="caixa-laranja">
           <h3>CAPAS PERSONALIZÁVEIS</h3>
@@ -38,7 +50,7 @@
           celular e só então compre.
         </p>
 
-        <button>Personalizar agora</button>
+        <a class="hero-cta" href="#personalizar">Personalizar agora</a>
 
         <p class="diferenciais">
           Preview em tempo real • Envio para todo o Brasil
@@ -65,7 +77,7 @@
     <!-- FIM SECTION LARANJA -->
 
     <!-- INICIO SECTION ABOUT -->
-    <seciont class="about">
+    <section class="about" id="sobre">
       <div class="about-left">
         <h3><span>POR QUE </span>FEHCAPAS<span>?</span></h3>
 
@@ -105,16 +117,16 @@
           <button><img src="images/seta.svg" alt="imagem seta" /></button>
         </div>
       </div>
-    </seciont>
+    </section>
     <!-- FIM SECTION ABOUT -->
 
     <!-- INICIO SECTION MONTAR-CAPA -->
-    <section class="montar-capa">
+    <section class="montar-capa" id="personalizar">
       <div class="montar-left">
         <h3>A PARTE MAIS LEGAL!</h3>
         <h2>Monte sua capa em poucos cliques.</h2>
         <p>Escolha uma foto, escreva uma frase ou comece do zero.</p>
-        <button>Começar a personalizar</button>
+        <a class="montar-cta" href="#colecoes">Começar a personalizar</a>
       </div>
 
       <div class="montar-right">
@@ -134,7 +146,7 @@
     <!-- FIM SECTION MONTAR-CAPA -->
 
     <!-- INICIO SECTION COLEÇÃO -->
-     <section class="colecao">
+     <section class="colecao" id="colecoes">
 
       <div class="titulo-colecao">
         <h3>ESCOLHA SEU ESTILO</h3>
@@ -192,8 +204,8 @@
           <p>Sua capa conta a sua história.</p>
         </div>
         <div class="links">
-          <a href="https://www.linkedin.com/in/perfilfernandovieira/" target="_blank"><img src="images/linkedin.png" alt="linkedin img"></a>
-          <a href="https://github.com/euFehVieira/FehCapas" target="_blank"><img src="images/github.png" alt="github img"></a>
+          <a href="https://www.linkedin.com/in/perfilfernandovieira/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><img src="images/linkedin.png" alt="linkedin img"></a>
+          <a href="https://github.com/euFehVieira/FehCapas" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><img src="images/github.png" alt="github img"></a>
         </div>
       </div>
 
@@ -202,5 +214,32 @@
       </div>
      </footer>
     <!-- FIM FOOTER -->
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const menuLinks = document.querySelectorAll(".navbar a");
+
+      function closeMenu() {
+        document.querySelector("header").classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Abrir menu");
+      }
+
+      menuToggle.addEventListener("click", () => {
+        const isOpen = document.querySelector("header").classList.toggle("menu-open");
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+      });
+
+      menuLinks.forEach((link) => link.addEventListener("click", closeMenu));
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") closeMenu();
+      });
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script src="animations.js"></script>
   </body>
 </html>
